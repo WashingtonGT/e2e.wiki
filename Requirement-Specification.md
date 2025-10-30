@@ -40,5 +40,23 @@ Usability    | 80% of users can complete core tasks within 5 minutes of onboardi
 
 Explicitly state what is out of scope (to prevent misunderstandings).
 
+## 2. Requirement Item Types
+Your SRS should organize all requirements into distinct, traceable categories.
+Each item should have a unique tag and be measurable or testable.
+
+### 2.1 Functional Requirements (FR)
+
+Describe what the system shall do. Captures functions, interactions, and behaviors.
+
+**Functional Requirement Hierarchy**
+ 
+Level | Description | Trace to | Example
+--    | --                            | -- | --
+L1    | Mission Goal                  | Product Vision | “Digitalize law enforcement workflows”
+L2    | Function Group / Capability   | Vision Goal    | “Case Management”
+L3    | Feature / Sub-Function        | Capability     | “Create Case”
+L4    | Functional Requirement        | Feature        | “System shall generate a unique Case ID”
+L5    | User Story                    | Implementation Spec | “Implement Case ID generator”
+
 
 
