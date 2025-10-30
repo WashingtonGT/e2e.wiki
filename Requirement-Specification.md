@@ -69,7 +69,9 @@ You can think of it as a module of system purpose, not yet implementation detail
 A Feature (or Function) is a distinct, deliverable system behavior or service that provides measurable value to a user or stakeholder.
 It is the smallest functional unit that can stand alone as a valuable capability, but it can still be decomposed into multiple functional requirements (FRs) or user stories for implementation.
 
-#### 2.1.3 A Functional Requirement defines a specific behavior, function, or service that a system or component shall perform in order to fulfill its intended purpose.
+#### 2.1.3 Functional Requirement
+
+A Functional Requirement defines a specific behavior, function, or service that a system or component shall perform in order to fulfill its intended purpose.
 It specifies what the system must do — not how it does it — in terms that are complete, testable, and unambiguous.
 
 Functional Requirements translate the “what” of a feature into explicit, measurable, implementable statements.
@@ -80,3 +82,8 @@ They:
 * Serve as the foundation for design, development, and testing.
 * Ensure that every feature is fully described and traceable to user or business needs.
 
+#### 2.1.4 User Story
+
+A User Story is a short, structured statement that describes a user’s goal or interaction with the system in order to deliver a specific piece of business value.
+
+It expresses who the user is, what they need to do, and why it matters — forming the bridge between the functional requirement (what the system must do) and the implementation (how developers will deliver it).
