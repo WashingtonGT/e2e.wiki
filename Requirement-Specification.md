@@ -58,5 +58,9 @@ L3    | Feature / Sub-Function        | Capability     | “Create Case”
 L4    | Functional Requirement        | Feature        | “System shall generate a unique Case ID”
 L5    | User Story                    | Implementation Spec | “Implement Case ID generator”
 
+#### 2.1.1 Function Group / Capability
+A Function Group (or Capability) is a logical cluster of related functions that collectively deliver a distinct business outcome or system service.
+It sits between high-level business objectives and individual functional requirements, serving as the bridge between “why” and “what.”
 
+You can think of it as a module of system purpose, not yet implementation detail.
 
