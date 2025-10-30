@@ -50,17 +50,33 @@ Describe what the system shall do. Captures functions, interactions, and behavio
 
 **Functional Requirement Hierarchy**
  
-Level | Description | Trace to | Example
---    | --                            | -- | --
-L1    | Mission Goal                  | Product Vision | “Digitalize law enforcement workflows”
-L2    | Function Group / Capability   | Vision Goal    | “Case Management”
-L3    | Feature / Sub-Function        | Capability     | “Create Case”
-L4    | Functional Requirement        | Feature        | “System shall generate a unique Case ID”
-L5    | User Story                    | Implementation Spec | “Implement Case ID generator”
+Level | Description |  Example
+--    | --                            | -- 
+L1    | Mission Goal                  |  “Digitalize law enforcement workflows”
+L2    | Function Group / Capability   | “Case Management”
+L3    | Feature / Function            | “Create Case”
+L4    | Functional Requirement        | “System shall generate a unique Case ID”
+L5    | User Story                    | “Implement Case ID generator”
 
 #### 2.1.1 Function Group / Capability
 A Function Group (or Capability) is a logical cluster of related functions that collectively deliver a distinct business outcome or system service.
 It sits between high-level business objectives and individual functional requirements, serving as the bridge between “why” and “what.”
 
 You can think of it as a module of system purpose, not yet implementation detail.
+
+#### 2.1.2 Feature (or Function) 
+
+A Feature (or Function) is a distinct, deliverable system behavior or service that provides measurable value to a user or stakeholder.
+It is the smallest functional unit that can stand alone as a valuable capability, but it can still be decomposed into multiple functional requirements (FRs) or user stories for implementation.
+
+#### 2.1.3 A Functional Requirement defines a specific behavior, function, or service that a system or component shall perform in order to fulfill its intended purpose.
+It specifies what the system must do — not how it does it — in terms that are complete, testable, and unambiguous.
+
+Functional Requirements translate the “what” of a feature into explicit, measurable, implementable statements.
+
+They:
+
+* Define system behavior under specific conditions.
+* Serve as the foundation for design, development, and testing.
+* Ensure that every feature is fully described and traceable to user or business needs.
 
