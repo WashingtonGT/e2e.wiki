@@ -36,6 +36,9 @@ Scalability  | How many users (concurrent users) to serve
 Security     | Compliance with ISO 27001 & data encryption in transit and at rest
 Usability    | 80% of users can complete core tasks within 5 minutes of onboarding
 
+### 1.5 Scope Exclusions
+
+Explicitly state what is out of scope (to prevent misunderstandings).
 
 
 
