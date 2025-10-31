@@ -1,3 +1,6 @@
-Welcome to the e2e wiki!
+# Welcome to the e2e  Engineering to Excellence
 
-Requirements Specification
+## Vision:
+
+Develop a method to materialize the engineering knowledge, which can balance the capacity and efficiency between human and computing, deliver efficiency and excellence. 
+
